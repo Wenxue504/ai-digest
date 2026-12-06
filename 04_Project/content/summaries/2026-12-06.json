@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-06",
+  "generated_by": "ai",
+  "items": {
+    "5e637bc432df": {
+      "title_zh": "Anthropic 公开历代 Claude 预训练 loss 曲线，实际算力低于外界预期",
+      "summary": "Anthropic 公开了历代 Claude 模型的预训练 loss 曲线，并称训练实际消耗的算力明显低于外界预期。预训练曲线此前极少对外披露，公开后可用于判断各代模型的规模变化与训练效率。",
+      "category": "模型",
+      "rank": 1
+    },
+    "03ab832ce195": {
+      "title_zh": "OpenAI 与 Anthropic 联合声明：新发现的密码学弱点并非紧迫威胁",
+      "summary": "OpenAI 与 Anthropic 就近期一项据称引发美国联邦安全机构警觉的密码学研究发表联合声明，称新发现的弱点并非紧迫威胁。两家通常竞争的实验室罕见联名回应，说明相关研究已进入监管视野，也会影响企业升级加密方案的时间表。",
+      "category": "研究",
+      "rank": 2
+    },
+    "de945fa65a8a": {
+      "title_zh": "国产开源模型 MiniCPM5-15B-A2.5B 称达到奥数金牌水平，可在手机运行",
+      "summary": "国产开源模型 MiniCPM5-15B-A2.5B 发布，官方称其在奥数级别推理上达到金牌水平，并能在手机上直接运行。十几 B 量级的小模型在数学推理上追平竞赛级表现，意味着端侧可用的任务范围在继续扩大。",
+      "category": "模型",
+      "rank": 3
+    },
+    "a3523a556e68": {
+      "title_zh": "OpenAI 宣称证伪四维光滑庞加莱猜想",
+      "summary": "OpenAI 宣称证伪了四维光滑庞加莱猜想，称通过两条技术路线寻找四维空间的反例。若结论获数学界认可，这将是 AI 参与攻克经典拓扑难题的标志性案例，目前仍属机构宣称、待同行验证。",
+      "category": "研究",
+      "rank": 4
+    },
+    "ad0bab3d154f": {
+      "title_zh": "YouTube 将「完全由 AI 生成」的曲目剔出订阅分成",
+      "summary": "YouTube 表示会把「完全由 AI 生成」的曲目排除在订阅收入分成之外，但没有下架这些曲目、也未完全取消其变现。平台开始在分成环节区分 AI 生成与人工创作，这会直接影响 AI 音乐账号的收入模式。",
+      "category": "政策",
+      "rank": 5
+    },
+    "41fc9f5eef6a": {
+      "title_zh": "DeepSeek 模型被改造为循环 Transformer，4 张 GPU 完成 8 轮循环",
+      "summary": "有开发者将 DeepSeek 模型改造为循环 Transformer 结构，在 4 张 GPU 上即可完成 8 轮循环。把循环放进编码器是近期以低成本提升推理深度的一条路线，这类小算力实验有助于判断它是否真的有效。",
+      "category": "研究",
+      "rank": 6
+    },
+    "191b5d7a6dcd": {
+      "title_zh": "有团队在 GitHub 开源 CUDA 兼容实现，称性能反超官方 TensorRT",
+      "summary": "有团队在 GitHub 开源了一套 CUDA 兼容实现，作者称在同一块英伟达显卡上性能超过官方 TensorRT。英伟达的软件栈长期是其硬件优势的一部分，社区替代实现能否复现这一结果值得关注。",
+      "category": "硬件",
+      "rank": 7
+    },
+    "8f894e01a021": {
+      "title_zh": "Vercel 推出实验性看板，调度人类与代码智能体的协同任务",
+      "summary": "Vercel 推出实验性看板，用于协调人类与代码智能体之间的任务分配与调度。随着编码智能体接手更多任务，如何把人与智能体放进同一条任务队列，正成为开发工具的新竞争点。",
+      "category": "产品",
+      "rank": 8
+    },
+    "68cba956d010": {
+      "title_zh": "DeepMind 推出 Gemini Robotics 2.5，强调安全性与学习速度",
+      "summary": "DeepMind 推出 Gemini Robotics 2.5，称新版本在安全性、灵巧度和学习速度上都有提升。机器人模型迭代到 2.5 版，说明 Gemini 的具身方向已进入按版本推进的产品化节奏。",
+      "category": "模型",
+      "rank": 9
+    },
+    "58b91e16b675": {
+      "title_zh": "斯坦福 Hazy Research 发布 Plato's Key：让 LLM 直接复用其他模型的内部表示",
+      "summary": "斯坦福 Hazy Research 发布 Plato's Key，只需一次旋转加全局缩放，就能让一个 LLM 直接使用另一个模型的内部表示。这类无需重新训练即可跨模型复用表示的方法，为模型之间的迁移与组合提供了低成本路径。",
+      "category": "研究",
+      "rank": 10
+    }
+  }
+}
