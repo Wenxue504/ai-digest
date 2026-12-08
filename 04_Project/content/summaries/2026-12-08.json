@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "generated_by": "ai",
+  "items": {
+    "01fef3f40621": {
+      "title_zh": "OpenAI 请求驳回校园枪击案相关诉讼，法官此前拒绝封存 ChatGPT 对话记录",
+      "summary": "OpenAI 就 Tumbler Ridge 校园枪击案引发的诉讼提出驳回动议，否认承担法律责任；数日前一名联邦法官驳回了它封存部分 ChatGPT 对话摘录的请求。争论焦点是模型对话记录能否作为呈堂证据，这一系列裁决将界定 AI 公司在用户数据披露上的义务范围。",
+      "category": "政策",
+      "rank": 1
+    },
+    "db6646c43b59": {
+      "title_zh": "Cohere 更新开源语音转写模型，并推出 nano 轻量版",
+      "summary": "Cohere 更新其开源语音转写模型，新增面向口述场景的语音清理（clean speech）模式，并发布 nano 轻量版本。开源与轻量两条线并行，意味着需要自建转写能力的团队多了可在本地部署的选项。",
+      "category": "模型",
+      "rank": 2
+    },
+    "cf5ccad7bc7f": {
+      "title_zh": "Arm AGI CPU 与 OpenCloudOS 9 完成兼容性认证，指向智能体算力底座",
+      "summary": "Arm 的 AGI CPU 与 OpenCloudOS 9 完成兼容性认证，双方把目标场景定为智能体的算力底座。兼容认证是服务器芯片进入操作系统支持列表的前置条件，也是企业采购评估时的硬性门槛。",
+      "category": "硬件",
+      "rank": 3
+    },
+    "e6b718ed3859": {
+      "title_zh": "Pangram CEO：不应把 AI 检测工具当作「万无一失」",
+      "summary": "AI 检测公司 Pangram 的 CEO Max Spero 表示，把自家检测工具视为「不会出错」是一种误用，他本人也不主张这样的用法。在教育和出版场景越来越依赖 AI 检测来判定内容来源时，厂商主动划出能力边界，提示这类结果更适合当线索而非裁决依据。",
+      "category": "产品",
+      "rank": 4
+    },
+    "713b61aeaf80": {
+      "title_zh": "加密安全公司 QIZ Security 完成 1900 万美元 A 轮融资",
+      "summary": "QIZ Security 宣布完成 1900 万美元 A 轮融资，专攻常被忽视的加密环节，称要在普遍的安全焦虑中提供更好的加密方案。在多家实验室接连报告互联网加密算法弱点之后，加密基础设施正从技术细节变成明确的投资主题。",
+      "category": "资本",
+      "rank": 5
+    }
+  }
+}
