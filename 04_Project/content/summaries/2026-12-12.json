@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-12",
+  "generated_by": "ai",
+  "items": {
+    "b981da76d36a": {
+      "title_zh": "OpenAI 开始推送 GPT-6.3 Astra，首次原生理解音频与视频",
+      "summary": "OpenAI 开始推送新旗舰模型 GPT-6.3 Astra，称其首次能原生感知音频与视频，并且效率更高。对做语音和视频应用的团队来说，原生多模态意味着一层转写或抽帧管线可以省掉，延迟与成本结构会随之变化。",
+      "category": "模型",
+      "rank": 1
+    },
+    "043929fbd304": {
+      "title_zh": "Claude Duet 全量上线：Opus 5.5 原生驱动，自带云电脑并可指挥 Claude Code",
+      "summary": "Claude Duet 从测试转为全量上线，底层由 Opus 5.5 原生驱动，自带云电脑并可指挥 Claude Code，已接入 1.5 万个插件。把编码、云主机与插件生态收进同一个入口，说明智能体产品的比拼已从模型参数转向任务编排和生态接入。",
+      "category": "模型",
+      "rank": 2
+    },
+    "fdcb2aed703a": {
+      "title_zh": "苹果 HomeView 27.3 放开第三方聊天机器人，可直接对话 ChatGPT、Gemini、Claude",
+      "summary": "苹果在 HomeView Software Version 27.3 中放开第三方 AI 聊天机器人，用户可在 HomeView 内直接与 ChatGPT、Gemini、Claude 对话。系统级入口对多家模型开放，意味着苹果更愿意做分发渠道，而不是只把用户留在自家助手里。",
+      "category": "产品",
+      "rank": 3
+    },
+    "c7cf57931213": {
+      "title_zh": "商汤 SenseNova Realita 支持 AI 视频 24 小时直播，称每分钟成本低于离线生成 1 秒",
+      "summary": "商汤的 SenseNova Realita 支持 AI 视频 24 小时连续直播，官方称每分钟的生成成本比过去离线模型生成 1 秒还低。实时视频生成能不能变成长期运行的服务，取决于这类成本曲线，而不只是画质演示。",
+      "category": "模型",
+      "rank": 4
+    },
+    "141e939dbc39": {
+      "title_zh": "MiniMax 内部模型 MIM 今起向科研机构分级开放",
+      "summary": "MiniMax 宣布内部模型 MIM 即日起向科研机构分级开放，并称部分前沿研究能力超出预期。对科研团队来说，这是开源权重与闭源 API 之外的新获取路径，也让模型公司在真实科研场景里拿到反馈。",
+      "category": "模型",
+      "rank": 5
+    },
+    "da265506425a": {
+      "title_zh": "OpenAI 数学团队传出解散，此前仍在冲击世纪数学猜想",
+      "summary": "据量子位报道，此前仍在冲击世纪数学猜想的 OpenAI 数学团队传出解散。数学推理长期被当作检验模型能力上限的硬场景，团队撤并会让外界重估 OpenAI 在这条线上的投入优先级。",
+      "category": "研究",
+      "rank": 6
+    },
+    "cae27a30d7f7": {
+      "title_zh": "数据中心散热公司 Karman 融资 3.2 亿美元，单台 HPU 可搬运 10 兆瓦热量",
+      "summary": "数据中心散热初创公司 Karman 完成 3.2 亿美元融资，其 HPU 单台可搬运 10 兆瓦热量，官方称能替代五台传统冷水机组并省电约 10%。AI 数据中心的瓶颈正从芯片扩到供电与散热，这类设备能否按时交付直接决定算力扩张的速度。",
+      "category": "资本",
+      "rank": 7
+    },
+    "b4e87c7f7e28": {
+      "title_zh": "Chrome 中的 Gemini 可自动套用已保存技能，并支持对话新建技能",
+      "summary": "Chrome 里的 Gemini 现在可以自动套用已保存的技能，也能通过对话新建技能，并在指令旁附加参考文件。把重复操作沉淀成可复用技能，是浏览器里的 AI 从一次性问答走向可编排工具的关键一步。",
+      "category": "产品",
+      "rank": 8
+    },
+    "8163b3f10519": {
+      "title_zh": "在谷歌工作 14 年的工程师因 AI 武器立场与开发节奏公开辞职",
+      "summary": "在谷歌工作 14 年的工程师 Jeff Klingner 公开辞职，理由包括公司改变在 AI 武器上的立场、以及 AI 开发节奏过快。一线工程师以公开信退出，是判断大公司在 AI 伦理约束上是否松动的一个具体信号。",
+      "category": "政策",
+      "rank": 9
+    },
+    "950960376221": {
+      "title_zh": "World Mechanics 以 3000 万美元启动，研究生成式 AI 如何理解物理世界",
+      "summary": "World Mechanics 以 3000 万美元启动，称要深入神经网络内部，研究生成式 AI 如何理解物理世界。机器人要可靠落地，需要能解释模型对物理世界的表征，这类可解释性工作正从论文走向独立实验室。",
+      "category": "研究",
+      "rank": 10
+    },
+    "a0d5e8bba767": {
+      "title_zh": "X 前产品负责人创办 Foil，为企业区分善意与恶意机器人",
+      "summary": "X 前产品负责人创办的 Foil 推出信任基础设施，帮企业分辨善意与恶意机器人。当智能体开始代替人执行操作，判断请求来自谁，会和身份认证一样成为基础能力。",
+      "category": "产品",
+      "rank": 11
+    },
+    "ede7fc8631d5": {
+      "title_zh": "Google 允许 AI Ultra 订阅在 Amp、Vercel fx 等第三方编码智能体中使用",
+      "summary": "Google 允许 AI Ultra 订阅用户在 Amp、Vercel 的 fx、Hermes Agent、OpenCode 等第三方编码智能体中使用 Gemini 4。订阅权益跨产品通用，说明模型厂商在把编码智能体当争夺开发者的入口，而不是只卖自家 IDE。",
+      "category": "产品",
+      "rank": 12
+    },
+    "34019ad79910": {
+      "title_zh": "DeepMind 推出 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网拥塞",
+      "summary": "DeepMind 介绍 CANOS-PST 与 CANOS-Switch 两个模型，称可帮电网调度员在毫秒级缓解线路拥塞。电网拥塞是新增用电负荷接入时最常见的约束，调度速度直接决定新数据中心能多快并网。",
+      "category": "研究",
+      "rank": 13
+    }
+  }
+}
