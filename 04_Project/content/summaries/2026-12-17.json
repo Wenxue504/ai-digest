@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-17",
+  "generated_by": "ai",
+  "items": {
+    "c08d0e268cda": {
+      "title_zh": "美国四州起诉 OpenAI、Anthropic、Google 等 AI 公司，寻求叫停「超高风险」AI 开发",
+      "summary": "美国四个州对 OpenAI、Anthropic、Google、Meta 和 SpaceX 等 AI 公司提起诉讼，寻求叫停被其称为「超高风险」（ultrahazardous）的 AI 开发活动。若这一针对「超高风险活动」的法律路径被法院接受，前沿模型开发可能面临事前限制，而不只是事后追责。",
+      "category": "政策",
+      "rank": 1
+    },
+    "ff2380d1c077": {
+      "title_zh": "DeepMind 发布 Gemini Decision 2，定位前沿决策模型",
+      "summary": "DeepMind 发布 Gemini Decision 2，称其为前沿决策模型（frontier decision model），是 Gemini Decision 系列的新一代。决策模型继续单独迭代，说明「做判断、做取舍」正被当作一项独立能力来训练，值得观察它在 Agent 执行链路里承担多少工作。",
+      "category": "模型",
+      "rank": 2
+    },
+    "486cd75f8f63": {
+      "title_zh": "DeepMind 介绍 Gemini Titanium，用前沿模型加强网络防御",
+      "summary": "DeepMind 发文介绍 Gemini Titanium，主题是以前沿模型推进网络防御（frontier cyber defense）。把 Gemini 用于网络安全攻防，意味着模型竞赛正延伸到安全领域，值得关注它在真实防御流程中的落地方式。",
+      "category": "模型",
+      "rank": 3
+    },
+    "09e0afba4943": {
+      "title_zh": "Ramp 以 780 亿美元估值完成 30 亿美元融资，估值半年接近翻倍",
+      "summary": "企业财务运营平台 Ramp 完成 30 亿美元融资，估值达到 780 亿美元，这是其今年第三次融资，资金将用于扩展金融运营平台和不断增长的 AI 工具套件。企业财务场景的 AI 功能正成为这类公司估值半年接近翻倍的支点，也让「AI 加财务运营」成为资本追逐的方向。",
+      "category": "资本",
+      "rank": 4
+    },
+    "abd11cb3bd40": {
+      "title_zh": "Adobe 允许用户在 Photoshop 和 Lightroom 中关闭生成式 AI",
+      "summary": "Adobe 将在 Photoshop 和 Lightroom 中提供设置，让用户完全屏蔽生成式 AI 功能，此前摄影师群体对 AI 编辑工具表达了不满。在把生成式 AI 不断塞进创意应用之后又给出「一键关闭」，说明专业用户对可控性的要求已成为产品设计必须回应的约束。",
+      "category": "产品",
+      "rank": 5
+    },
+    "c2431685fe9b": {
+      "title_zh": "MIT 科技评论：机器人流量首次超过人类，互联网已被 bot 接管",
+      "summary": "MIT 科技评论援引数据称，机器人流量在互联网上首次超过人类，尽管网络流量本身从未如此繁忙。当 bot 流量占到多数，内容平台、广告结算和数据分析中「真人」的占比与识别方式都会被迫调整。",
+      "category": "研究",
+      "rank": 6
+    },
+    "244b9197c2f1": {
+      "title_zh": "Allstate 承认大规模系统故障由 AI 驱动的网络攻击引发",
+      "summary": "保险公司 Allstate 承认此前的大规模技术故障由 AI 驱动的网络攻击造成，称仍在调查事件的范围与影响，但预计不会产生重大财务影响。大型企业公开把系统停摆归因于 AI 驱动的攻击，意味着安全事件的复盘与定损正把自动化攻击纳入常规威胁模型。",
+      "category": "产品",
+      "rank": 7
+    },
+    "3765540da7d1": {
+      "title_zh": "Meta 为 AI 智能体 Muse 推出 Windows 应用，已上架 Microsoft Store",
+      "summary": "Meta 开始为旗下 AI 智能体 Muse 推出 Windows 应用，用户可从 Microsoft Store 下载，Meta 此前在 10 月曾就此作出承诺。Muse 从移动端扩展到桌面端，智能体助手的入口之争正从手机对话转向 PC 上的日常操作。",
+      "category": "产品",
+      "rank": 8
+    },
+    "ebb6fbfe2436": {
+      "title_zh": "清华、北大等高校联合发布 Param3DBench，首个参数化三维资产生成评测榜单",
+      "summary": "清华、北大、同济、UNSW、厦大与自动化所联合发布首个参数化三维资产生成评测榜单 Param3DBench，定位为面向编程智能体的参数化三维资产评测体系。给 AI Coding 设专榜把「生成参数化三维资产」变成可比较的指标，为衡量编程智能体的实际落地能力提供了新基准。",
+      "category": "研究",
+      "rank": 9
+    },
+    "75ac78873160": {
+      "title_zh": "千问办公上线「应用」与生态开放平台，让 Agent 接入 SaaS 业务现场",
+      "summary": "千问办公上线「应用」与生态开放平台，主打让 Agent 直接进入 SaaS 的业务现场。办公智能体的竞争正从单一助手功能转向平台与生态接入，谁的 Agent 能直接连进企业现有 SaaS 流程，会成为下一阶段的比拼重点。",
+      "category": "产品",
+      "rank": 10
+    },
+    "f95f531be0eb": {
+      "title_zh": "Freebuff 融资 1500 万美元，押注用广告为免费 AI 工具买单",
+      "summary": "Y Combinator 支持的初创公司 Freebuff 完成 1500 万美元融资，公司称已有 100 万用户和 750 万美元年化营收，模式是用广告收入支撑免费 AI 工具。广告变现能否覆盖免费 AI 的算力成本，是这轮 AI 应用商业模式中最受关注的分岔路之一。",
+      "category": "资本",
+      "rank": 11
+    },
+    "bdbf3bef2122": {
+      "title_zh": "Meta 把 Muse 带到印度，上线初期仅提供 iOS 版",
+      "summary": "Meta 在印度推出 AI 智能体 Muse 应用，上线初期仅提供 iOS 版本，报道称此举发生在 Meta 迫使 Instinct 退出 WhatsApp 之后。在自家 WhatsApp 上先清走竞品再把 Muse 推向印度，Meta 用渠道优势为自家智能体开路的做法，值得关注其在合规与竞争层面的后续。",
+      "category": "产品",
+      "rank": 12
+    },
+    "5194aaaa867e": {
+      "title_zh": "Kara 融资 820 万美元，用培育钻石给 AI 芯片降温",
+      "summary": "Kara 完成 820 万美元融资，方案是用实验室培育钻石为 AI 芯片散热，报道称芯片冷却是业界最难缠、最昂贵的瓶颈之一。算力扩张把散热推成硬约束，散热材料与器件正被更多资本纳入关注范围。",
+      "category": "资本",
+      "rank": 13
+    },
+    "389fc7a5346d": {
+      "title_zh": "Meta 在 180 亿美元和解后上线青少年保护功能：15 分钟休息提醒与每日 2 小时上限",
+      "summary": "Meta 加入青少年安全功能，包括每 15 分钟的休息提醒，并称自明年起把青少年在 Instagram 和 Facebook 上的使用时长限制为两小时。180 亿美元和解之后的这套限制，把平台追求使用时长的产品目标与合规要求摆到了对立面，也可能成为其他社交平台的参照。",
+      "category": "产品",
+      "rank": 14
+    },
+    "5525b8f1937c": {
+      "title_zh": "Tuesday Labs 押注「可爱」家用机器人，想让具身智能更快进入家庭",
+      "summary": "初创公司 Tuesday Labs 认为外形可爱、容易亲近的机器人，比像「终结者」那样的形态更快进入家庭。家用机器人的形态之争本质是接受度之争，外观与亲和力能否转化成购买意愿，将影响消费级具身智能的落地节奏。",
+      "category": "硬件",
+      "rank": 15
+    }
+  }
+}
