@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-23",
+  "generated_by": "ai",
+  "items": {
+    "ea13722bb676": {
+      "title_zh": "Meta 推出 Muse Network，让用户的 Muse 智能体互相通信协作",
+      "summary": "Meta 为 Muse 智能体加入相互通信与协作的能力，新公布的 Muse Network 允许用户的个人 Muse 与亲友的智能体围绕共同目标协同工作。这是把社交关系从人与人扩展到智能体与智能体的一步，智能体之间的授权范围与隐私边界也将随之成为产品设计的新问题。",
+      "category": "产品",
+      "rank": 1
+    },
+    "17308d4c212a": {
+      "title_zh": "数学家要求 OpenAI 与 Anthropic 为数学成果宣称拿出证明",
+      "summary": "在 OpenAI 与 Anthropic 相继宣称解决若干重大数学问题后，数学界公开要求两家公司给出可核查的证明，而不是停留在结论层面。数学研究的通行规则是结论必须经得起同行验证，这场追问把前沿实验室「用 AI 做数学」的宣称推到了可检验性的关口。",
+      "category": "研究",
+      "rank": 2
+    },
+    "8100670d07e3": {
+      "title_zh": "Cognition 将 AI 编程智能体 Devin 带到 iPhone 与 iPad",
+      "summary": "Cognition 发布 Devin 的 iPhone 与 iPad 版，开发者可在移动端委派编程任务、审查拉取请求并合并代码。编程智能体的使用场景从桌面延伸到手机，意味着「随时分派、随时验收」正在成为这类产品的标配能力。",
+      "category": "产品",
+      "rank": 3
+    },
+    "21babb00ff7f": {
+      "title_zh": "Grammarly 就 AI「专家审阅」功能与作者达成和解，拟赔付 300 万至 350 万美元",
+      "summary": "Grammarly 母公司 Superhuman 同意支付 300 万至 350 万美元，了结作者就其「Expert Review」AI 功能发起的诉讼，该功能在生成审阅意见时使用了作者姓名。这是 AI 写作工具在署名与素材使用边界上付出的又一份和解代价，也为同类功能划出了一条成本线。",
+      "category": "政策",
+      "rank": 4
+    },
+    "f3e7113f70ed": {
+      "title_zh": "DeepMind 为 AI 智能体加入实时安全监督",
+      "summary": "Google DeepMind 发文介绍其为 AI 智能体内置的安全监督智能体，并给出早期评估。让智能体在执行过程中接受实时监督，是其在自主完成任务时降低越权操作与误动作风险的一条直接路径。",
+      "category": "研究",
+      "rank": 5
+    },
+    "5ea2b5edf09c": {
+      "title_zh": "印度非营利组织要求竞争监管机构阻止 Muse 在 WhatsApp 上线，除非放行竞品助手",
+      "summary": "Meta 的 Muse 上线数日即在印度遭遇反垄断申诉，一家非营利组织要求竞争监管机构在允许其他 AI 助手同台使用之前叫停 Muse 在 WhatsApp 的部署。超级应用内置自家 AI 助手是否会形成新的入口垄断，正在成为多国监管共同关注的问题。",
+      "category": "政策",
+      "rank": 6
+    },
+    "560831b9404a": {
+      "title_zh": "Friend 的 AI 吊坠新增代办功能，月费升至 999 美元",
+      "summary": "AI 伴侣设备 Friend 加入网页浏览与购物能力，同时转向每月 999 美元的高价订阅。硬件型 AI 伴侣把「替你办事」当作溢价支点，这个价位能否被市场接受将检验此类产品的价值主张。",
+      "category": "产品",
+      "rank": 7
+    },
+    "5bc965fbf3e5": {
+      "title_zh": "Google 发布 Gemini 后训练问答，谈 Gemini 如何重回前沿",
+      "summary": "Google 官方博客以问答形式介绍 DeepMind 的 Gemini 后训练工作，受访者为 Melvin Johnson。后训练是决定模型能力与行为的关键环节，这次公开交底让外界得以看到 Gemini 回到前沿的具体做法。",
+      "category": "研究",
+      "rank": 8
+    },
+    "a6e8715b5822": {
+      "title_zh": "Mistral 新设 Max 档位，包含 1800 美元 Vibe 用量",
+      "summary": "Mistral 在定价页新增 Max 档位，对应 1800 美元的 Vibe 用量额度。大额用量包把定价重心放在重度开发者与企业客户上，是 Mistral 在竞争激烈的模型市场里争取高价值用户的定价尝试。",
+      "category": "产品",
+      "rank": 9
+    },
+    "cb810989b9de": {
+      "title_zh": "Anthropic 在 GitHub 发布 crypto-notes 密码学笔记仓库",
+      "summary": "Anthropic 在 GitHub 上线 crypto-notes 仓库，整理其密码学相关笔记，该项目在 Hacker News 获得 172 分与 66 条评论。这批公开笔记为外界了解 Anthropic 的密码学研究提供了第一手材料。",
+      "category": "研究",
+      "rank": 10
+    },
+    "589d91e60ecd": {
+      "title_zh": "OpenAI 更新其安全案例方法",
+      "summary": "OpenAI 发布博客，更新其在安全案例（safety cases）上的做法，文章在 Hacker News 获得 64 分。安全案例是前沿实验室向监管与公众说明模型风险如何受控的结构化论证，此类更新是观察其安全口径变化的窗口。",
+      "category": "政策",
+      "rank": 11
+    }
+  }
+}
