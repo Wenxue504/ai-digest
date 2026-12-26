@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T02:33:48.310894+08:00",
+  "count": 6,
+  "dropped": 199,
+  "has_ai_summary": true,
+  "items": [
+    {
+      "id": "1bd890979664",
+      "title_zh": "量子位报道称 OpenAI 内部模型用 21 页论文证明 π 与 e 代数独立",
+      "title_orig": "OpenAI证明π与e代数独立，只用21页",
+      "summary": "量子位报道，OpenAI 内部模型以一篇 21 页的论文宣称证明了 π 与 e 代数独立，这是数学界长期悬置的问题之一。若结论经同行评议成立，将是 AI 直接产出重要数学成果的标志性案例，值得等待数学界的独立验证。",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "source": "量子位",
+      "published": "2026-12-13T14:30:06+08:00",
+      "category": "研究",
+      "score": 3.2,
+      "rank_hint": 1
+    },
+    {
+      "id": "e340c38e87f4",
+      "title_zh": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "title_orig": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "summary": "微软正式上线 Azure HorizonDB，一款在 PostgreSQL 之上内置向量检索与 AI 能力的托管数据库。对做语义检索或 RAG 的团队来说，向量能力进入托管数据库意味着不必再单独维护一套向量库。",
+      "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "published": "2026-12-13T18:00:00+08:00",
+      "category": "产品",
+      "score": 3.6,
+      "rank_hint": 2
+    },
+    {
+      "id": "1092c7a737a3",
+      "title_zh": "谷歌据报暂停与数据标注公司 Mercor 的合作",
+      "title_orig": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "据 TechCrunch 报道，谷歌可能已暂停与数据标注初创公司 Mercor 的合作。数据标注是大模型训练链条上的关键外包环节，头部客户的关系变动会传导到整个数据服务行业。",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "published": "2026-12-13T04:50:56+08:00",
+      "category": "资本",
+      "score": 1.9,
+      "rank_hint": 3
+    },
+    {
+      "id": "1221b6ac4231",
+      "title_zh": "安全公司 Tracebit 用电子游戏分散 AI 攻击智能体的注意力",
+      "title_orig": "Researchers derailed AI cyberattacks with video games",
+      "summary": "安全公司 Tracebit 在实验中演示，让执行网络攻击的 AI 智能体接触到俄罗斯方块这类游戏，部分场景下可以打断其攻击流程。这种「干扰而非拦截」的思路，为防御自主攻击智能体提供了一个低成本的新方向。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "published": "2026-12-13T03:13:34+08:00",
+      "category": "研究",
+      "score": 1.8,
+      "rank_hint": 4
+    },
+    {
+      "id": "a7f7925340cb",
+      "title_zh": "为开放权重模型设计可确定性校验的 BitTorrent infohash",
+      "title_orig": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "summary": "一份技术规范提出为开放权重模型文件生成确定性的 BitTorrent infohash，让同一份权重在不同来源之间可以用哈希直接核对。对靠社区分发几十 GB 权重的场景来说，这能降低镜像来源不一致或文件被替换的风险。",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "source": "Hacker News",
+      "published": "2026-12-13T22:26:20+08:00",
+      "category": "产品",
+      "score": 2.55,
+      "rank_hint": 5
+    },
+    {
+      "id": "69d15f18845a",
+      "title_zh": "CircleCI 扩展智能测试能力，主打降低 CI/CD 成本",
+      "title_orig": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "summary": "CircleCI 扩展了平台的智能测试能力，称可降低 CI/CD 成本、加快 AI 驱动的开发流程。对高频合并 AI 生成代码的团队来说，测试环节的耗时与费用是流水线上最直接的压力点。",
+      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "published": "2026-12-13T19:00:00+08:00",
+      "category": "产品",
+      "score": 2.1,
+      "rank_hint": 6
+    }
+  ]
+}

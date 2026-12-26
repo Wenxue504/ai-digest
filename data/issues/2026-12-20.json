@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T12:16:01.367210+08:00",
+  "count": 6,
+  "dropped": 195,
+  "has_ai_summary": true,
+  "items": [
+    {
+      "id": "a064e7997338",
+      "title_zh": "Anthropic 限制 AI 研究：出于安全还是压制竞争对手？",
+      "title_orig": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "TechCrunch 报道，Anthropic 对 AI 研究施加限制，公司对此回应称「我们预计这种做法不会受欢迎」。报道将争议聚焦于这一限制究竟是为安全考虑，还是意在压制竞争对手。",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T04:05:57+08:00",
+      "category": "政策",
+      "score": 3.6,
+      "rank_hint": 1
+    },
+    {
+      "id": "ec58ed4a7e9c",
+      "title_zh": "FAA 举报人称 AI 工具仓促上线，让空管人员「困惑又沮丧」",
+      "title_orig": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "TechCrunch 报道，美国联邦航空管理局（FAA）一名空管人员以举报人身份表示，AI 工具 SMART 系统的「仓促整合」让同事们「困惑且沮丧」。在空管这类安全关键岗位推进 AI，一线人员的适应问题与运行安全风险随之受到关注。",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T04:43:28+08:00",
+      "category": "政策",
+      "score": 2.4,
+      "rank_hint": 2
+    },
+    {
+      "id": "d608a5b0482f",
+      "title_zh": "新许可证 MITNC-1.0 在 MIT 协议上附加「NO CLAUDE」限制",
+      "title_orig": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "GitHub 上出现名为 MITNC-1.0 的许可证项目，标题写作「MIT + NO CLAUDE License」，即在 MIT 许可证之外附加针对 Claude 的限制。该项目在 Hacker News 获得 1760 分和 419 条评论，显示 AI 时代开源代码的使用边界正引发开发者热议。",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "published": "2026-12-20T00:14:51+08:00",
+      "category": "政策",
+      "score": 2.75,
+      "rank_hint": 3
+    },
+    {
+      "id": "6266b9df85f2",
+      "title_zh": "陶哲轩一天连发 3 篇论文，用 35 页解释 AI 的 5 页证明",
+      "title_orig": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "summary": "量子位报道，菲尔兹奖得主陶哲轩一天内连续发布 3 篇论文，用 35 页篇幅解释 AI 给出的 5 页证明。报道引述称，未来数学论文的价值将更多体现在叙事上，AI 参与证明正在改变数学写作与评价方式。",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "source": "量子位",
+      "published": "2026-12-19T08:44:48+08:00",
+      "category": "研究",
+      "score": 0.8,
+      "rank_hint": 4
+    },
+    {
+      "id": "b02263a62ba6",
+      "title_zh": "GPT-6.3 Astra 能听声音修车，还能推断没拍到的内容",
+      "title_orig": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "summary": "量子位报道，GPT-6.3 Astra 学会通过听声音诊断汽车故障。文章还以「没拍到的东西，也能被 AI 猜出来了」形容模型从有限线索中推断的能力。",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "source": "量子位",
+      "published": "2026-12-19T23:56:44+08:00",
+      "category": "模型",
+      "score": 2.2,
+      "rank_hint": 5
+    },
+    {
+      "id": "fe85966f4a73",
+      "title_zh": "e2e 工具可用自己的 Claude Code 或 Codex 登录经由 ACP 运行代理测试",
+      "title_orig": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "summary": "InfoQ 中文站介绍 e2e 工具：用户可以利用自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤。这类工具把现有编码代理接入端到端测试流程，为开发者验证智能体行为提供了一种做法。",
+      "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "published": "2026-12-20T12:16:01.367210+08:00",
+      "category": "产品",
+      "score": 3.8,
+      "rank_hint": 6
+    }
+  ]
+}
